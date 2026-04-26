@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240" role="img" aria-label="Karl Redenbach">
+  <rect width="240" height="240" rx="32" fill="#ffffff"/>
+  <rect x="26" y="22" width="188" height="196" rx="28" fill="#f15a24"/>
+  <rect x="35" y="31" width="170" height="178" rx="22" fill="#d8e2ea"/>
+  <defs>
+    <clipPath id="karlClip">
+      <rect x="37" y="33" width="166" height="174" rx="20"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#karlClip)">
+    <rect x="37" y="33" width="166" height="174" fill="#d9e4ec"/>
+    <rect x="37" y="33" width="166" height="58" fill="#6f4b30"/>
+    <rect x="46" y="91" width="50" height="62" rx="6" fill="#eef3f6"/>
+    <rect x="145" y="91" width="50" height="62" rx="6" fill="#eef3f6"/>
+    <circle cx="120" cy="99" r="38" fill="#c88b64"/>
+    <path d="M82 86c5-28 23-41 48-39 21 2 34 15 39 36-19-14-35-17-50-13-14 4-24 12-37 16z" fill="#1f1d1d"/>
+    <path d="M93 131c6 10 16 16 27 16s21-6 27-16v-12H93z" fill="#b87c58"/>
+    <path d="M55 219c8-50 35-76 65-76s57 26 65 76z" fill="#ffffff"/>
+    <path d="M87 161c20 14 46 14 66 0l13 58H74z" fill="#f7f9fb"/>
+    <text x="120" y="188" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" font-weight="700" fill="#596273">agenticscale.ai</text>
+    <circle cx="105" cy="96" r="4" fill="#202033"/>
+    <circle cx="135" cy="96" r="4" fill="#202033"/>
+    <path d="M108 116c7 6 17 6 24 0" fill="none" stroke="#7a4933" stroke-width="4" stroke-linecap="round"/>
+    <path d="M97 82c5-5 12-7 19-5" fill="none" stroke="#1f1d1d" stroke-width="4" stroke-linecap="round"/>
+    <path d="M124 77c8-3 16-1 21 5" fill="none" stroke="#1f1d1d" stroke-width="4" stroke-linecap="round"/>
+  </g>
+</svg>

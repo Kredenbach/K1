@@ -1,0 +1,30 @@
+# Runtime data
+data/*.db
+data/*.db-*
+data/*.log
+data/*.pid
+data/attachments/
+
+# Local secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Node / tooling
+node_modules/
+npm-debug.log*
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Generated scratch/output
+scratch/
+output/

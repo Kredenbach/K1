@@ -1,0 +1,176 @@
+AGENTICSCALE · DC3 SETA SIGNAL SERIES
+DC3 SETA FOLLOW-ON PROFESSIONAL SUPPORT SERVICES (FA7014)
+NCI Information Systems × AgenticScale
+Agentic AI Architecture for the DC3 SETA Follow-On Contract
+Working Document — April 2026
+SECTION 01 — THE OPPORTUNITY
+We have been working with DC3's programme team on the agentic AI architecture supporting the DC3 SETA Follow-On contract (FA7014), closing 21 May 2026. NCI Information Systems is the partner we want to bring in for the federal IT and cybersecurity SETA anchor.
+Field
+Detail
+Tender
+DC3 SETA Follow on Systems Engineering and Technical Assistance Professional Support Services
+Solicitation
+FA7014
+Agency
+Department of the Air Force / DoD Cyber Crime Center (DC3), Andrews AFB, MD
+Value
+Multi-year SETA professional support services contract
+Close
+21 May 2026
+Scope
+Digital forensics, cyber operations, malware analysis, intelligence analysis, AI/ML integration, technical programme support, systems engineering
+Evaluation criteria
+Technical capability, past performance, management approach, SETA delivery excellence
+Governance
+DoD AI Strategy, human-in-the-loop oversight, explainability, DFARS/CMMC compliance
+NCI Information Systems has built a strong position in federal IT, cybersecurity, and programme support for DoD clients, with a track record of SETA delivery across multiple defence agencies. Their IT modernisation, cybersecurity, and programme management capability maps directly to DC3's SETA requirements. The gap is an agentic layer that makes NCI's delivery continuously monitored and reportable.
+AgenticScale holds four patent-pending methods mapping directly to this programme: Agentic Fabric (multi-agent orchestration), Human API (analyst-centred workflow automation), Retrieval-Guided Learning (institutional knowledge and pattern recall), and Benchmarks as a Control System (continuous programme assurance). All are demo-ready today.
+SECTION 02 — NCI INFORMATION SYSTEMS OVERVIEW
+NCI Information Systems is a federal IT and cybersecurity company delivering IT modernisation, cybersecurity, and programme management services to DoD and federal agencies. Brian Clark is CEO. Charles Woodrow is President. Keith Burgess is CTO. Marcus Henry is Director BD. [TO VERIFY: email pattern nciinformationsystems.com, company has been through multiple acquisitions] Revenue estimated at $200M to $500M. [TO VERIFY: post-acquisition status]
+DC3 SETA Domain
+NCI Existing Capability
+Agentic Opportunity
+Digital Forensics
+Federal IT and cybersecurity technical support for DoD clients. Systems engineering capability applicable to DC3 forensics workflow and tool support.
+Digital Forensics Intelligence Agent, automated triage and reporting across DC3 casework pipeline.
+Cyber Operations
+Cybersecurity services and operations for DoD clients. Active cybersecurity programme delivery experience.
+Cyber Threat Analysis Agent, continuous monitoring of malware, TTPs, and attribution signals.
+Malware Analysis
+Cybersecurity technical analysis for DoD programmes. Technical depth applicable to malware analysis support.
+Cyber Threat Analysis Agent extended with NCI cybersecurity expertise.
+Intelligence Analysis
+Programme support and analytical services for DoD clients. Structured technical reporting experience.
+Intelligence Synthesis Agent, aggregates workstream outputs into structured DC3 products.
+AI/ML Integration
+IT modernisation and AI/ML integration for federal DoD environments. Programme management experience for AI/ML deployments.
+AI/ML Integration Monitor, oversight of AI/ML model performance and explainability.
+SECTION 03 — AGENTIC ARCHITECTURE
+Architecture Overview
+Table 1, Agent architecture mapped to DC3 SETA service domains
+Layer
+Agent
+Patent Basis
+Purpose
+Forensics Intelligence
+Digital Forensics Intelligence Agent
+Agentic Fabric
+Automated triage, correlation, and reporting across DC3 digital forensics casework pipeline
+Cyber Threat
+Cyber Threat Analysis Agent
+Retrieval-Guided Learning
+Continuous monitoring and analysis of malware, TTPs, and attribution signals
+Programme Assurance
+SETA Programme Assurance Agent
+Benchmarks as a Control System
+Automated tracking of SETA milestones, deliverables, and compliance
+AI/ML Governance
+AI/ML Integration Monitor
+Benchmarks as a Control System
+Oversight of AI/ML model performance, data integrity, and explainability
+Intelligence Synthesis
+Intelligence Synthesis Agent
+Human API
+Aggregates cross-domain intelligence, generates structured reports for DC3 leadership
+Agent Detail
+Table 2, Agent specifications
+Agent
+Function
+Data Sources
+Output
+Digital Forensics Intelligence Agent
+Automates DC3 forensics case triage.
+DC3 case management, evidence repositories, analytical knowledge base
+Prioritised case queue, triage scores, draft reports.
+Cyber Threat Analysis Agent
+Monitors threat feeds continuously.
+Threat intelligence, MITRE ATT&CK, DC3 case indicators
+Daily threat bulletin, TTP mapping, attribution reports.
+SETA Programme Assurance Agent
+Monitors DC3 SETA milestones and compliance.
+Task order management, deliverable tracking, compliance registry
+Programme health dashboard, milestone alerts, compliance reports.
+AI/ML Integration Monitor
+Monitors AI/ML model performance in DC3 environment.
+Model performance logs, DC3 AI governance requirements
+Model dashboards, governance summary.
+Intelligence Synthesis Agent
+Aggregates workstream outputs into structured DC3 intelligence products.
+Forensics outputs, threat data, programme reports, DC3 templates
+Weekly intelligence summary, structured DC3 products.
+NCI Information Systems' federal IT, cybersecurity, and SETA delivery track record is the anchor for this submission. The SETA Programme Assurance Agent and AI/ML Integration Monitor are the most directly relevant capabilities for NCI's profile.
+Appendix A, Mermaid Source
+Mermaid source. Render using mmdc.
+graph TD
+A[DC3 Cases] --> B[Digital Forensics Agent]
+B --> C[Triage Reports]
+D[Threat Feeds] --> E[Cyber Threat Agent]
+E --> F[Threat Bulletin]
+G[Task Order Data] --> H[Programme Assurance Agent]
+H --> I[Health Dashboard]
+J[ML Logs] --> K[AI/ML Monitor]
+K --> L[Governance Reports]
+B & E & H & K --> M[Intelligence Synthesis Agent]
+M --> N[DC3 Leadership Products]
+SECTION 04 — WORKFLOW WALKTHROUGH
+The following walkthrough traces a DC3 SETA IT and cybersecurity programme task through NCI's delivery workflow.
+Table 3, DC3 SETA delivery workflow: NCI Information Systems
+Step
+NCI Action
+Agent Action
+Output
+1. Task intake
+Technical lead receives DC3 task.
+Digital Forensics Agent cross-references scope.
+Analytical context, related prior work.
+2. Technical analysis
+Analyst processes data.
+Cyber Threat Agent correlates threat data.
+Threat correlation report.
+3. Malware review
+Analyst reviews malware indicators.
+Agent correlates against known malware families.
+Malware family report, TTP mapping.
+4. Programme milestone
+PM reviews milestone status.
+Programme Assurance Agent generates health report.
+Milestone dashboard, risk flags.
+5. Report drafting
+Analyst drafts DC3 deliverable.
+Intelligence Synthesis Agent generates DC3-format draft.
+Draft deliverable ready.
+6. DC3 submission
+Deliverable submitted.
+Intelligence Synthesis Agent updates running summary.
+Leadership briefing updated.
+7. AI/ML check
+DC3 requests AI governance evidence.
+AI/ML Monitor generates governance report.
+Governance report delivered.
+8. Monthly reporting
+Monthly SETA report due.
+Programme Assurance Agent generates report.
+Report produced without manual collation.
+SECTION 05 — PARTNERSHIP MODEL AND NEXT STEPS
+Partnership Model
+NCI Information Systems leads the DC3 SETA Follow-On submission for federal IT, cybersecurity, and programme management workstreams. AgenticScale brings the agentic AI layer configured for NCI's DC3 environment.
+Reference Clients
+Table 4, AgenticScale commercial references
+Client
+Deployment
+AGL
+Agentic service management. Automated case triage reduced resolution time from 6.5 days to 3 minutes.
+NBN Co
+AI-assisted network operations and fault prediction at national scale.
+Westfield
+Autonomous enterprise operations management and cross-domain intelligence aggregation.
+TransGrid
+Predictive infrastructure monitoring and automated compliance and assurance reporting.
+Proposed Call Agenda
+We are proposing a 30-minute call with Brian and Karl Redenbach, CEO of AgenticScale. Three items:
+Architecture walkthrough against DC3 SETA task order requirements, 15 minutes.
+Live demonstration of the Digital Forensics Intelligence Agent and Cyber Threat Analysis Agent, 10 minutes.
+Partnership structure, IP licensing, and submission timeline for FA7014, 5 minutes.
+To confirm a time, contact Karl Redenbach directly: karl.redenbach@agenticscale.ai
+About AgenticScale
+AgenticScale is an Australian AI company that builds and deploys agentic AI systems for enterprise and Defence organisations. We hold four patents covering the core methods used in this architecture: Agentic Fabric, Human API, Retrieval-Guided Learning, and Benchmarks as a Control System. Commercial clients include AGL, NBN Co, Westfield, and TransGrid. We are engaging with the DC3 SETA Follow-On (FA7014) as a technology partner, not as a prime contractor.

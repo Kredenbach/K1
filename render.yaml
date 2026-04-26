@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: agenticscale-campaign-manager
+    env: python
+    plan: free
+    buildCommand: "pip install -r requirements.txt"
+    startCommand: "HOST=0.0.0.0 python app/server.py"
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.0
+      - key: SAM_GOV_API_KEY
+        sync: false

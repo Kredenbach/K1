@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240" role="img" aria-label="Alex Ryder">
+  <rect width="240" height="240" fill="#ffffff"/>
+  <circle cx="120" cy="120" r="96" fill="#f15a24"/>
+  <circle cx="120" cy="120" r="84" fill="#dfe8f2"/>
+  <defs>
+    <clipPath id="avatarClip">
+      <circle cx="120" cy="120" r="80"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#avatarClip)">
+    <rect x="38" y="38" width="164" height="164" fill="#d8e5ef"/>
+    <circle cx="87" cy="76" r="8" fill="#ffe0b5" opacity=".9"/>
+    <circle cx="153" cy="76" r="8" fill="#ffe0b5" opacity=".9"/>
+    <circle cx="120" cy="104" r="38" fill="#b97955"/>
+    <path d="M76 100c2-32 24-50 56-48 18 1 32 9 40 22-12-4-27-4-39 1-18 7-37 5-57 25z" fill="#202033"/>
+    <path d="M82 92c4-24 23-42 49-41 24 1 43 15 49 39-13-12-27-17-42-13-12 3-20 15-34 16-9 1-16-2-22-1z" fill="#111827"/>
+    <path d="M77 208c7-42 28-65 43-65s36 23 43 65z" fill="#ffffff"/>
+    <path d="M95 148l25 24 25-24 9 61H86z" fill="#f9fafb"/>
+    <path d="M95 148c8 8 17 12 25 12s17-4 25-12v-10H95z" fill="#a96849"/>
+    <path d="M106 110c4 4 8 6 14 6s10-2 14-6" fill="none" stroke="#6f3f2e" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="105" cy="98" r="4" fill="#202033"/>
+    <circle cx="135" cy="98" r="4" fill="#202033"/>
+  </g>
+</svg>

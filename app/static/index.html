@@ -1,0 +1,655 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>AgenticScale Business Development OS</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css?v=agenticscale-ops-15" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <div class="brand">
+          <img src="assets/agenticscale-logo.jpg" alt="AgenticScale.ai" />
+        </div>
+        <nav class="side-nav">
+          <details class="nav-group" open>
+            <summary>Management</summary>
+            <button class="nav-item active" data-view="dashboard">Management Dashboard</button>
+            <button class="nav-item" data-view="finance">Finance & Accounting</button>
+            <button class="nav-item" data-view="contacts">CRM</button>
+            <button class="nav-item" data-view="documents">Documents</button>
+            <button class="nav-item" data-view="people">People</button>
+            <button class="nav-item" data-view="products">Products</button>
+          </details>
+          <details class="nav-group" open>
+            <summary>Sales & Marketing Opportunities</summary>
+            <button class="nav-item" data-view="campaigns">Campaigns</button>
+            <button class="nav-item" data-view="connections">Connections</button>
+            <button class="nav-item" data-view="sources">Tender Sources</button>
+            <button class="nav-item" data-view="tenders">Tender & RFP Pipeline</button>
+            <button class="nav-item" data-view="outbound">Outbound Drafts</button>
+            <button class="nav-item" data-view="social">Social Media</button>
+          </details>
+          <details class="nav-group">
+            <summary>Projects</summary>
+            <button class="nav-item" data-view="projects">Project Register</button>
+            <button class="nav-item" data-view="demos">Technical Demonstrations</button>
+          </details>
+          <details class="nav-group">
+            <summary>Technical</summary>
+            <button class="nav-item" data-view="agents">AI Agents</button>
+            <button class="nav-item" data-view="workflows">Workflows</button>
+            <button class="nav-item" data-view="technical">Technical Deployment</button>
+          </details>
+          <details class="nav-group">
+            <summary>Admin</summary>
+            <button class="nav-item" data-view="reporting">Reporting</button>
+            <button class="nav-item" data-view="sitemap">Sitemap</button>
+            <button class="nav-item" data-view="settings">Settings</button>
+          </details>
+        </nav>
+        <div class="sidebar-note">
+          <strong>Mode</strong>
+          <span>Review-first outreach. Exchange send is represented as draft-ready until we wire Office 365.</span>
+        </div>
+      </aside>
+
+      <main>
+        <header class="topbar">
+          <div>
+            <p class="eyebrow">AgenticScale operating system</p>
+            <h1 id="page-title">Management Dashboard</h1>
+          </div>
+          <div class="page-owner" id="page-owner">
+            <img class="owner-avatar photo-avatar" src="assets/alex-ryder.svg" alt="Alex Ryder" />
+            <div>
+              <span>AI agent owner</span>
+              <strong>Alex Ryder</strong>
+              <small>Business OS Agent · reports to Karl Redenbach</small>
+              <a class="owner-chat" href="mailto:alex.ryder@agenticscale.ai?subject=Chat%20with%20Alex%20Ryder">Chat</a>
+              <small>AI Agent · alex.rider@agenticscale.ai · +61 2 5550 0142</small>
+            </div>
+          </div>
+        </header>
+
+        <section id="dashboard" class="view active">
+          <section class="management-hero">
+            <div>
+              <p class="eyebrow">This month</p>
+              <h2>Business development command centre</h2>
+              <p>Track April readiness for the 1 May launch: client revenue, proposal volume, meeting creation, reports, schedules, and demonstration activity across AgenticScale.</p>
+            </div>
+            <div class="hero-target">
+              <span>Monthly revenue target</span>
+              <strong>$2.0M</strong>
+              <small>Launch operating month begins 1 May</small>
+            </div>
+          </section>
+          <div class="management-grid" id="management-metrics"></div>
+          <section class="surface">
+            <div class="section-head">
+              <h2>Operating areas</h2>
+              <span class="muted">Business, sales, and technical delivery</span>
+            </div>
+            <div class="module-grid">
+              <article><a data-view-link="finance" href="#finance"><strong>Finance & Accounting</strong><span>Revenue, targets, invoices, cash position, and monthly reporting.</span></a></article>
+              <article><a data-view-link="contacts" href="#contacts"><strong>CRM</strong><span>One company database for clients, target companies, partners, suppliers, opportunities, contacts, suppression, and relationship history.</span></a></article>
+              <article><a data-view-link="projects" href="#projects"><strong>Projects</strong><span>Client delivery, milestones, internal commitments, and implementation status.</span></a></article>
+              <article><a data-view-link="campaigns" href="#campaigns"><strong>Campaigns & Opportunities</strong><span>Tenders, patents, partner outreach, viral email campaigns, and proposal activity.</span></a></article>
+              <article><a data-view-link="technical" href="#technical"><strong>Technical Deployment</strong><span>Azure hosting, containers, environments, APIs, background workers, and reliability.</span></a></article>
+              <article><a data-view-link="demos" href="#demos"><strong>Technical Demonstrations</strong><span>Demo sites, customer prototypes, sandbox deployments, and proof-of-value assets.</span></a></article>
+            </div>
+          </section>
+          <section class="surface">
+            <div class="section-head">
+              <h2>Reports & schedules</h2>
+              <span class="muted">Management rhythm for weekly execution</span>
+            </div>
+            <div class="schedule-grid">
+              <article><strong>Weekly management report</strong><span>Revenue, proposals, meetings, demos, risks, and owner notes every Monday.</span></article>
+              <article><strong>Campaign performance report</strong><span>Drafts created, approvals pending, emails sent, replies, meetings, and suppressed contacts.</span></article>
+              <article><strong>Finance report</strong><span>Xero-ready view for monthly revenue, proposal value, invoices, cash collection, and forecast.</span></article>
+              <article><strong>Technical/demo report</strong><span>Active demos, deployment status, customer environments, and technical blockers.</span></article>
+            </div>
+          </section>
+          <div class="two-col">
+            <section class="surface">
+              <div class="section-head">
+                <h2>Core lists</h2>
+                <span class="muted">Operating order</span>
+              </div>
+              <div id="core-list" class="visual-list compact"></div>
+            </section>
+            <section class="surface">
+              <div class="section-head">
+                <h2>Continuous improvement log</h2>
+                <span class="muted">Staging feedback and changes</span>
+              </div>
+              <div id="improvement-list" class="visual-list compact"></div>
+            </section>
+          </div>
+        </section>
+
+        <section id="finance" class="view">
+          <section class="surface">
+            <div class="section-head">
+              <h2>Finance & Accounting</h2>
+              <span class="muted">Targets, billing, and project starts</span>
+            </div>
+            <div id="finance-targets" class="management-grid compact-grid"></div>
+          </section>
+          <section class="surface">
+            <div class="section-head">
+              <h2>Cashflow forecast</h2>
+              <span class="muted">Access: Alison, Nicolas, Karl, Ann</span>
+            </div>
+            <div id="cashflow-list" class="visual-list"></div>
+          </section>
+        </section>
+
+        <section id="projects" class="view">
+          <section class="surface">
+            <div class="section-head">
+              <h2>Projects</h2>
+              <span class="muted">Sprint, start/finish dates, MCP/sites, and documentation</span>
+            </div>
+            <div id="project-list" class="visual-list"></div>
+          </section>
+        </section>
+
+        <section id="people" class="view">
+          <section class="surface">
+            <div class="section-head">
+              <h2>Agentic mesh org chart</h2>
+              <span class="muted">Human team, agent support, ownership, access, and KPIs</span>
+            </div>
+            <div id="org-chart" class="org-chart"></div>
+          </section>
+          <section class="surface">
+            <div class="section-head">
+              <h2>People and agent management KPIs</h2>
+              <span class="muted">Human users plus their agent support</span>
+            </div>
+            <div id="people-list" class="visual-list"></div>
+          </section>
+        </section>
+
+        <section id="products" class="view">
+          <section class="surface">
+            <div class="section-head">
+              <h2>Core product offering</h2>
+              <span class="muted">Executive briefings and products sold through campaigns</span>
+            </div>
+            <div id="product-list" class="visual-list"></div>
+          </section>
+        </section>
+
+        <section id="technical" class="view">
+          <section class="surface">
+            <div class="section-head">
+              <h2>Technical Deployment</h2>
+              <span class="muted">Products, instances, integrations, and client environments</span>
+            </div>
+            <div id="technical-product-list" class="visual-list"></div>
+          </section>
+          <section class="surface">
+            <div class="section-head">
+              <h2>Technical reports & schedules</h2>
+              <span class="muted">Deployment operating rhythm</span>
+            </div>
+            <div class="schedule-grid">
+              <article><strong>Azure readiness report</strong><span>Container health, environment variables, secrets, database status, and domain readiness.</span></article>
+              <article><strong>Integration schedule</strong><span>SAM.gov, AusTender, Microsoft 365, Xero, document library, and CRM sync milestones.</span></article>
+              <article><strong>Reliability checks</strong><span>Background jobs, weekly scans, email queues, retry status, and alert ownership.</span></article>
+            </div>
+          </section>
+        </section>
+
+        <section id="demos" class="view">
+          <section class="surface">
+            <div class="section-head">
+              <h2>Technical Demonstrations</h2>
+              <span class="muted">Demo agents and environments currently set up</span>
+            </div>
+            <div id="demo-agent-list" class="visual-list"></div>
+          </section>
+        </section>
+
+        <section id="social" class="view">
+          <section class="surface">
+            <div class="section-head">
+              <h2>Social media</h2>
+              <span class="muted">LinkedIn, X, YouTube, website, and computer-use publishing processes</span>
+            </div>
+            <div id="social-kpis" class="management-grid compact-grid"></div>
+            <div id="social-list" class="visual-list"></div>
+          </section>
+        </section>
+
+        <section id="connections" class="view">
+          <section class="surface">
+            <div class="section-head">
+              <h2>Connections</h2>
+              <span class="muted">Relationship intelligence, client maps, and connected campaign opportunities</span>
+            </div>
+            <div class="sub-tabs" role="tablist">
+              <button class="secondary active" data-connection-tab="map" type="button">Client Map</button>
+              <button class="secondary" data-connection-tab="profiles" type="button">Individual Profiles</button>
+              <button class="secondary" data-connection-tab="sources" type="button">Relationship Sources</button>
+              <button class="secondary" data-connection-tab="campaigns" type="button">Connected Campaigns</button>
+            </div>
+            <div id="connection-map" class="connection-panel active"></div>
+            <div id="connection-profiles" class="connection-panel"></div>
+            <div id="connection-sources" class="connection-panel"></div>
+            <div id="connection-campaigns" class="connection-panel"></div>
+          </section>
+        </section>
+
+        <section id="documents" class="view">
+          <section class="surface">
+            <div class="section-head">
+              <h2>Documents</h2>
+              <span class="muted">Owner: Alex Ryder. Sales, templates, client packs, and technical documents</span>
+            </div>
+            <div id="document-list" class="visual-list"></div>
+          </section>
+        </section>
+
+        <section id="sources" class="view">
+          <div class="two-col">
+            <section class="surface">
+              <div class="section-head">
+                <h2>Procurement source scans</h2>
+                <span class="muted">Weekly automation starts here</span>
+              </div>
+              <div class="quick-scan">
+                <div>
+                  <strong>First tender test</strong>
+                  <span>Hard-coded to the last 7 days. AusTender runs immediately; SAM.gov runs for all opportunity types when an API key is entered.</span>
+                </div>
+                <button class="primary" id="quick-seven-day-scan" type="button">Scan last 7 days</button>
+              </div>
+              <div class="source-grid">
+                <article class="source-card">
+                  <div>
+                    <h3>AusTender</h3>
+                    <p>Live API: api.tenders.gov.au/ocds. No API key required. Default test scans the last 7 days of published notices.</p>
+                  </div>
+                  <form id="austender-form" class="mini-form">
+                    <label>Days back<input name="days" type="number" min="1" max="60" value="7" /></label>
+                    <label>Agency filter<input name="agency" placeholder="optional, e.g. Department of Defence" /></label>
+                    <label>Keyword<input name="keyword" placeholder="AI, cyber, automation..." /></label>
+                    <button class="primary" type="submit">Run AusTender scan</button>
+                  </form>
+                </article>
+                <article class="source-card">
+                  <div>
+                    <h3>SAM.gov / US contracts</h3>
+                    <p>Live API: api.sam.gov/opportunities/v2/search. Default test scans all active opportunity types from the last 7 days.</p>
+                  </div>
+                  <form id="sam-form" class="mini-form">
+                    <label>API key<input name="api_key" type="password" placeholder="SAM_GOV_API_KEY" /></label>
+                    <label>Days back<input name="days" type="number" min="1" max="365" value="7" /></label>
+                    <label>Organisation<input name="organization" placeholder="optional, leave blank for all" /></label>
+                    <label>Title keyword<input name="query" placeholder="cyber, AI, SETA..." /></label>
+                    <button class="primary" type="submit">Run SAM.gov scan</button>
+                  </form>
+                </article>
+              </div>
+              <p class="form-message" id="source-message"></p>
+            </section>
+            <section class="surface">
+              <div class="section-head">
+                <h2>Automated workflow</h2>
+                <span class="muted">Target operating model</span>
+              </div>
+              <div class="workflow-list">
+                <div><strong>1. Weekly tender scan</strong><span>Pull AusTender and SAM.gov opportunities across government, then filter by AgenticScale fit.</span></div>
+                <div><strong>2. Fit scoring</strong><span>Prioritise AI, cyber, analytics, SETA, assurance, and automation tenders.</span></div>
+                <div><strong>3. Company research</strong><span>Identify relevant primes, incumbents, product vendors, and teaming partners.</span></div>
+                <div><strong>4. Contact finder</strong><span>Find at least six relevant contacts per company and update the CRM.</span></div>
+                <div><strong>5. Campaign prep</strong><span>Generate bespoke email, select attachment, and queue Exchange drafts.</span></div>
+              </div>
+            </section>
+          </div>
+          <section class="surface">
+            <div class="section-head">
+              <h2>Run history</h2>
+              <span class="muted">Imports, simulations, and failures</span>
+            </div>
+            <div id="source-run-list" class="record-list"></div>
+          </section>
+        </section>
+
+        <section id="tenders" class="view">
+          <section class="surface">
+            <div class="section-head">
+              <h2>Tender database</h2>
+              <span class="muted">SAM.gov, AusTender, and defence procurement records will land here.</span>
+            </div>
+            <div id="tender-list" class="record-list"></div>
+          </section>
+          <section class="surface">
+            <div class="section-head">
+              <h2>Tender full details</h2>
+              <span class="muted">Click a tender to inspect the imported record</span>
+            </div>
+            <div id="tender-detail" class="detail-panel"></div>
+          </section>
+          <section class="surface">
+            <div class="section-head">
+              <h2>Research automation design</h2>
+              <span class="muted">Next worker layer after source import</span>
+            </div>
+            <div class="research-board">
+              <div>
+                <strong>Tender research</strong>
+                <span>Extract scope, deadlines, agency, incumbents, product categories, and likely partner profiles.</span>
+              </div>
+              <div>
+                <strong>Company finder</strong>
+                <span>Search for primes, mid-market partners, relevant products, suppliers, and past-performance matches.</span>
+              </div>
+              <div>
+                <strong>CRM dedupe</strong>
+                <span>Check whether company/contact exists before creating records or campaign targets.</span>
+              </div>
+              <div>
+                <strong>Contact finder</strong>
+                <span>Find at least six business contacts per target company, with source and confidence.</span>
+              </div>
+              <div>
+                <strong>Campaign preparation</strong>
+                <span>Select attachment, draft bespoke emails, and queue Exchange/Office 365 drafts.</span>
+              </div>
+            </div>
+          </section>
+        </section>
+
+        <section id="contacts" class="view">
+          <div class="two-col wide-left">
+            <section class="surface">
+              <div class="section-head">
+                <h2>Companies</h2>
+                <span class="muted">Target partners, primes, suppliers, and incumbents</span>
+              </div>
+              <div id="company-list" class="record-list"></div>
+            </section>
+            <section class="surface">
+              <div class="section-head">
+                <h2>Add contact</h2>
+                <span class="muted">Email uniqueness prevents double-contacting</span>
+              </div>
+              <form id="contact-form" class="form-grid">
+                <label>Company<select name="company_id" required></select></label>
+                <label>First name<input name="first_name" required /></label>
+                <label>Last name<input name="last_name" /></label>
+                <label>Email<input name="email" type="email" required /></label>
+                <label>Role<input name="role" /></label>
+                <label>Source<input name="source" value="manual research" /></label>
+                <button class="primary" type="submit">Add contact</button>
+                <p class="form-message" id="contact-message"></p>
+              </form>
+            </section>
+          </div>
+          <section class="surface">
+            <div class="section-head">
+              <h2>Contact database</h2>
+              <span class="muted">Suppression and contact history live here</span>
+            </div>
+            <div id="contact-list" class="table-like"></div>
+          </section>
+          <div class="two-col">
+            <section class="surface">
+              <div class="section-head">
+                <h2>Meetings this week</h2>
+                <span class="muted">CRM meeting list</span>
+              </div>
+              <div id="meeting-list" class="visual-list compact"></div>
+            </section>
+            <section class="surface">
+              <div class="section-head">
+                <h2>Last contacts</h2>
+                <span class="muted">Recent relationship activity</span>
+              </div>
+              <div id="last-contact-list" class="visual-list compact"></div>
+            </section>
+          </div>
+        </section>
+
+        <section id="campaigns" class="view">
+          <section class="surface">
+            <div class="section-head">
+              <h2>Running campaigns</h2>
+              <span class="muted">Campaign register with AI owner, activity, and next action</span>
+            </div>
+            <div id="campaign-program-list" class="visual-list"></div>
+          </section>
+          <section class="surface">
+            <div class="section-head">
+              <h2>Suggested campaigns</h2>
+              <span class="muted">Top five review-and-approve opportunities</span>
+            </div>
+            <div id="suggested-campaigns" class="suggestion-grid"></div>
+          </section>
+          <section class="surface">
+            <div class="section-head">
+              <h2>Reports & schedules</h2>
+              <span class="muted">Outbound rhythm and approval gates</span>
+            </div>
+            <div class="schedule-grid">
+              <article><strong>Weekly tender campaign review</strong><span>New tenders, suggested partners, generated drafts, attachment status, and approvals due.</span></article>
+              <article><strong>Email send schedule</strong><span>Exchange sender account, daily limits, staged sends, reply monitoring, and meeting conversion.</span></article>
+              <article><strong>Opportunity report</strong><span>Proposal value, target companies, products, contacts found, responses, meetings, and next steps.</span></article>
+            </div>
+          </section>
+          <div class="two-col">
+            <section class="surface">
+              <div class="section-head">
+                <h2>Create campaign</h2>
+                <span class="muted">Generate bespoke drafts from tender, company, and contact context</span>
+              </div>
+              <form id="campaign-form" class="form-grid">
+                <label>Campaign name<input name="name" value="DC3 SETA partner outreach - NCI test" /></label>
+                <label>Tender<select name="tender_id" required></select></label>
+                <label>Attachment<select name="attachment_id"></select></label>
+                <label>Sender name<input name="sender_name" value="Karl Redenbach" /></label>
+                <label>Sender role<input name="sender_role" value="Co-founder and CEO" /></label>
+                <label>Sender company<input name="sender_company" value="AgenticScale" /></label>
+                <div class="contact-picker">
+                  <strong>Recipients</strong>
+                  <div id="campaign-contact-picker"></div>
+                </div>
+                <button class="primary" type="submit">Generate draft emails</button>
+                <p class="form-message" id="campaign-message"></p>
+              </form>
+            </section>
+            <section class="surface">
+              <div class="section-head">
+                <h2>Campaigns</h2>
+                <span class="muted">Drafts, audiences, and attachments</span>
+              </div>
+              <div id="campaign-list" class="record-list"></div>
+            </section>
+          </div>
+        </section>
+
+        <section id="workflows" class="view">
+          <section class="surface">
+            <div class="section-head">
+              <h2>Workflow builder</h2>
+              <span class="muted">n8n-style operating map for active automations</span>
+            </div>
+            <div id="workflow-kpis" class="workflow-kpis"></div>
+            <div id="workflow-canvas" class="workflow-canvas"></div>
+          </section>
+          <section class="surface">
+            <div class="section-head">
+              <h2>Workflow register</h2>
+              <span class="muted">When new workflows are added they appear here and on the canvas</span>
+            </div>
+            <div id="workflow-list" class="workflow-table"></div>
+          </section>
+          <div class="two-col">
+            <section class="surface">
+              <div class="section-head">
+                <h2>Email operating queue</h2>
+                <span class="muted">Review-first pipeline before Exchange send</span>
+              </div>
+              <div id="email-ops-list" class="ops-grid"></div>
+            </section>
+            <section class="surface">
+              <div class="section-head">
+                <h2>Automation policy</h2>
+                <span class="muted">Default controls for outbound safety</span>
+              </div>
+              <div class="policy-list">
+                <div><strong>Draft first</strong><span>Every outbound email is created as a draft-ready item before Exchange integration sends anything.</span></div>
+                <div><strong>Approval gate</strong><span>Production send requires explicit approval, suppression checks, attachment audit, and sender identity.</span></div>
+                <div><strong>Weekly cadence</strong><span>Source scans and research run weekly, then campaign suggestions queue for review.</span></div>
+                <div><strong>CRM memory</strong><span>Company, contact, suppression, and last-contacted history prevent repeat outreach.</span></div>
+              </div>
+            </section>
+          </div>
+        </section>
+
+        <section id="agents" class="view">
+          <section class="surface">
+            <div class="section-head">
+              <h2>AI agent team</h2>
+              <span class="muted">Agent identities, sender accounts, meetings, emails, and active campaigns</span>
+            </div>
+            <div id="agent-kpis" class="workflow-kpis"></div>
+            <div id="agent-list" class="agent-grid"></div>
+          </section>
+        </section>
+
+        <section id="reporting" class="view">
+          <section class="surface">
+            <div class="section-head">
+              <h2>Executive reporting</h2>
+              <span class="muted">High-level health across BD campaigns</span>
+            </div>
+            <div id="reporting-metrics" class="report-grid"></div>
+          </section>
+          <section class="surface">
+            <div class="section-head">
+              <h2>Scheduled reports</h2>
+              <span class="muted">Reports going out, owners, and cadence</span>
+            </div>
+            <div id="report-list" class="visual-list"></div>
+          </section>
+          <div class="two-col">
+            <section class="surface">
+              <div class="section-head">
+                <h2>Campaign status</h2>
+                <span class="muted">Suggested, draft, and sent pipeline</span>
+              </div>
+              <div id="campaign-report" class="record-list"></div>
+            </section>
+            <section class="surface">
+              <div class="section-head">
+                <h2>Workflow risk</h2>
+                <span class="muted">What needs attention next</span>
+              </div>
+              <div id="risk-report" class="record-list"></div>
+            </section>
+          </div>
+        </section>
+
+        <section id="sitemap" class="view">
+          <section class="surface">
+            <div class="section-head">
+              <h2>Sitemap</h2>
+              <span class="muted">Top-level product structure, kept simple so we can update it as the platform grows</span>
+            </div>
+            <div id="sitemap-tree" class="sitemap-tree"></div>
+          </section>
+        </section>
+
+        <section id="outbound" class="view">
+          <section class="surface">
+            <div class="section-head">
+              <h2>Outbound draft queue</h2>
+              <span class="muted">Review here before creating or sending through Exchange</span>
+            </div>
+            <div id="message-list" class="draft-list"></div>
+          </section>
+        </section>
+
+        <section id="settings" class="view">
+          <section class="surface">
+            <div class="section-head">
+              <h2>Settings</h2>
+              <span class="muted">Skills, email accounts, users, and platform controls</span>
+            </div>
+            <div class="settings-tabs">
+              <button class="secondary active" data-settings-tab="skills" type="button">Skills</button>
+              <button class="secondary" data-settings-tab="agents" type="button">Agents</button>
+              <button class="secondary" data-settings-tab="email" type="button">Email</button>
+              <button class="secondary" data-settings-tab="users" type="button">Users</button>
+              <button class="secondary" data-settings-tab="connections" type="button">Systems</button>
+              <button class="secondary" data-settings-tab="processes" type="button">Computer Use</button>
+              <button class="secondary" data-settings-tab="liststyle" type="button">List Style</button>
+              <button class="secondary" data-settings-tab="logos" type="button">Logo Management</button>
+              <button class="secondary" data-settings-tab="brand" type="button">Brand & Design</button>
+              <button class="secondary" data-settings-tab="platform" type="button">Platform</button>
+            </div>
+            <div id="settings-skills" class="settings-panel active">
+              <div id="skill-list" class="skill-grid"></div>
+            </div>
+            <div id="settings-agents" class="settings-panel">
+              <div id="settings-agent-list" class="visual-list"></div>
+            </div>
+            <div id="settings-email" class="settings-panel">
+              <div id="email-account-list" class="record-list"></div>
+            </div>
+            <div id="settings-users" class="settings-panel">
+              <div id="human-user-list" class="table-like"></div>
+            </div>
+            <div id="settings-connections" class="settings-panel">
+              <div id="system-connection-list" class="visual-list"></div>
+            </div>
+            <div id="settings-processes" class="settings-panel">
+              <div id="computer-use-list" class="visual-list"></div>
+            </div>
+            <div id="settings-liststyle" class="settings-panel">
+              <div id="list-style-list" class="visual-list"></div>
+            </div>
+            <div id="settings-logos" class="settings-panel">
+              <div class="quick-scan">
+                <div>
+                  <strong>Company logo resolver</strong>
+                  <span>Uses the company domain to pull a live logo/favicon image, then falls back to a clean initials tile when no domain is known.</span>
+                </div>
+                <button class="primary" type="button" disabled>Auto-refresh logos</button>
+              </div>
+              <div id="logo-management-list" class="visual-list"></div>
+            </div>
+            <div id="settings-brand" class="settings-panel">
+              <div id="brand-design-list" class="visual-list"></div>
+            </div>
+            <div id="settings-platform" class="settings-panel">
+              <div class="policy-list">
+                <div><strong>BD OS hierarchy</strong><span>Business Development OS owns CRM, workflows, users, source skills, documents, and email operations.</span></div>
+                <div><strong>Skill registry</strong><span>Source skills are procurement, patent, and market intelligence connectors that feed campaigns.</span></div>
+                <div><strong>Agent governance</strong><span>Each AI agent has a sender identity, workflow assignment, campaign status, and email/meeting metrics.</span></div>
+                <div><strong>Human approval</strong><span>Users approve sends, monitor replies, and own escalation decisions.</span></div>
+              </div>
+            </div>
+          </section>
+        </section>
+      </main>
+    </div>
+
+    <template id="empty-template">
+      <div class="empty">Nothing here yet.</div>
+    </template>
+
+    <script src="app.js?v=agenticscale-ops-15"></script>
+  </body>
+</html>

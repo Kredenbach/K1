@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240" role="img" aria-label="Richard Notmann-Watt">
+  <rect width="240" height="240" fill="#ffffff"/>
+  <rect x="24" y="22" width="192" height="196" rx="20" fill="#ff5a10"/>
+  <rect x="32" y="32" width="176" height="176" rx="8" fill="#cf6427"/>
+  <defs>
+    <clipPath id="richardClip">
+      <rect x="32" y="32" width="176" height="176" rx="8"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#richardClip)">
+    <rect x="32" y="32" width="176" height="176" fill="#d06427"/>
+    <path d="M49 213c8-48 34-74 71-74s63 26 71 74z" fill="#82bce0"/>
+    <path d="M82 158c20 20 56 20 76 0l13 55H69z" fill="#78b5da"/>
+    <path d="M90 147h60v20c-18 15-42 15-60 0z" fill="#b98165"/>
+    <circle cx="120" cy="105" r="43" fill="#c98d6c"/>
+    <path d="M77 92c5-34 28-53 62-50 24 2 40 16 47 39-22-9-45-8-67-1-17 6-29 7-42 12z" fill="#cfc4b7"/>
+    <path d="M82 80c14-27 50-38 83-22-10-1-20 1-31 5-19 7-33 10-52 17z" fill="#e1d7cc"/>
+    <rect x="89" y="99" width="28" height="18" rx="8" fill="none" stroke="#1f2937" stroke-width="4"/>
+    <rect x="123" y="99" width="28" height="18" rx="8" fill="none" stroke="#1f2937" stroke-width="4"/>
+    <path d="M117 108h6" stroke="#1f2937" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="104" cy="107" r="3" fill="#1f2937"/>
+    <circle cx="136" cy="107" r="3" fill="#1f2937"/>
+    <path d="M106 127c8 8 20 8 28 0" fill="none" stroke="#7b4a35" stroke-width="4" stroke-linecap="round"/>
+    <path d="M97 139c15 9 31 9 46 0" fill="none" stroke="#d8d8d8" stroke-width="3" stroke-linecap="round"/>
+    <path d="M82 168l38 45 38-45" fill="none" stroke="#3b7195" stroke-width="5"/>
+    <circle cx="120" cy="181" r="3" fill="#1f2937"/>
+  </g>
+</svg>
